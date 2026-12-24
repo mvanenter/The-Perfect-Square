@@ -1,0 +1,5 @@
+20 valid strict polygons, 20 distinct centred markers, 2 matched inset geometries. Maximum spreads 0.0009877924619274 0.00098478427266
+Stage 1 metrics reconciled 2471398 {'other': 2137129, 'rectangle': 298733, 'excluded': 30553, 'approximate': 3341, 'near': 862, 'extreme': 760, 'strict': 20} zero projected exact matches. All figure categories confirmed.
+Placed raster pixels at 300 dpi including reused tiles 21931484
+The_Perfect_Square.pdf [419.99916  593.998812] mm (4961, 7016) PNG, embedded fonts ['/YHJAKJ+CenturyGothic-Bold', '/WEEBFO+CenturyGothic'] RGB profile bytes [588] unique raster pixels 15141614
+The_Twenty.pdf [419.99916  593.998812] mm (4961, 7016) PNG, embedded fonts ['/ISWSAU+CenturyGothic-Bold', '/SXAGAS+CenturyGothic'] RGB profile bytes [588] unique raster pixels 0

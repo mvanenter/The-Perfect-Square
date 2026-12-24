@@ -1,0 +1,16 @@
+{
+  "id": 50823,
+  "title": "NZ Primary Land Parcels",
+  "published_at": "2026-12-18T22:36:59.636831Z",
+  "published_version": "https://data.linz.govt.nz/services/api/v1/layers/50823/versions/454414/",
+  "url_html": "https://data.linz.govt.nz/layer/50823-nz-primary-land-parcels/",
+  "data": {
+    "feature_count": 2471398,
+    "crs": "EPSG:4167",
+    "primary_key_fields": [
+      "id"
+    ],
+    "geometry_field": "shape"
+  },
+  "license": "Creative Commons Attribution 4.0 International"
+}

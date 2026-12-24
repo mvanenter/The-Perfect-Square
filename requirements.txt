@@ -1,0 +1,12 @@
+geopandas==1.1.0
+matplotlib==3.11.2
+numpy==2.2.6
+pandas==2.2.3
+pillow==13.0.0
+psutil==7.0.0
+pyogrio==0.11.0
+pyproj==3.7.1
+rasterio==1.4.3
+requests==2.32.4
+shapely==2.1.1
+pypdf==7.4.2
